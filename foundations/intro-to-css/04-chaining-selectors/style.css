@@ -1,3 +1,24 @@
+/* якщо селектори окремо то ми застосуємо ці лише для тих елементів другого класу які є дочірніми для елементу з першим класом*/
+ /* .avatar .proportioned{
+    width: 300px;
+    height: auto;
+}
+
+.avatar .distorted{
+    width: 200px;
+    height: 400px;
+} */
+/* якщо вони йдуть через кому то ми застосуємо стиль для обидвох класів avatar та proportioned  */
+/* .avatar, .proportioned{
+    width: 300px;
+    height: auto;
+}
+
+.avatar, .distorted{
+    width: 200px;
+    height: 400px;
+} */
+/* якщо вони йдуть без пробілу то ми застосуємо стиль лише для тих елементів що мають обидва ці класи*/
 .avatar.proportioned{
     width: 300px;
     height: auto;
