@@ -20,6 +20,10 @@ body {
 .content,
 .button-container {
   height: 60px;
+   display: flex;
+    align-items: center; /* code stolen from here https://stackoverflow.com/questions/9249359/vertically-align-text-within-a-div */
+    justify-content: center;
+
 }
 
 button {
