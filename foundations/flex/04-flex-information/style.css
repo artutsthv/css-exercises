@@ -18,7 +18,7 @@ img {
 .plants{
   display: flex;
   justify-content:space-around;
-  margin: 0 200px 0 200px;
+  gap: 52px;
 }
 
 .plant{
