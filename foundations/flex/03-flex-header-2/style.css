@@ -30,7 +30,7 @@ body {
   border-radius: 50%;
   width: 48px;
   height: 48px;
-  margin-right: 5px;
+  margin-right: 8px;
 }
 
 .logo {
@@ -38,7 +38,8 @@ body {
   font-size: 32px;
   font-weight: 900;
   font-style: italic;
-  margin-left: 5px;
+  margin-left: 8px;
+  margin-right: 16px;
 }
 
 button {
@@ -53,7 +54,7 @@ a {
   /* this removes the line under our links */
   text-decoration: none;
   color: rebeccapurple;
-  margin-left: 10px;
+  margin-right: 8px;
 }
 
 ul {
@@ -75,5 +76,5 @@ ul {
 
 .notifications{
   height: 30px;
-  margin-right: 20px;
+  margin-right: 16px;
 }
