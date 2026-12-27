@@ -26,11 +26,11 @@ body {
   border: 1px solid #eee;
   box-shadow: 2px 4px 16px rgba(0,0,0,.06);
   border-radius: 4px;
-  width: 300px;
+  width: 250px;
   height: 300px;
 }
 
-
+/* My code bellow: */
 body{
   display: flex;
   flex-direction: column;
@@ -47,6 +47,14 @@ body{
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
+  
+  padding: 32px;
+  gap: 20px;
+}
+
+.card{
+  font-size: 14px;
+  padding: 10px;
 }
 
 .header{
@@ -61,4 +69,20 @@ body{
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+ul{
+  list-style: none;
+  margin: 0;
+  padding-left: 10px;
+  font-size: 16px;
+}
+
+li{
+  margin-top: 10px;
+}
+
+a{
+  text-decoration: none;
+  color: #FFFFFF;
 }
